@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Japan Trip Plan · Mar 4–16, 2027</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #94a3b8;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #1e293b;
+      --success: #15803d;
+      --warning: #b45309;
+      --error: #dc2626;
+    }
+    html.dark {
+      --background: #0b1120;
+      --content: #111827;
+      --card: #1e293b;
+      --border: #334155;
+      --card-border: #334155;
+      --foreground: #f8fafc;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --secondary: #334155;
+      --secondary-foreground: #f1f5f9;
+      --success: #4ade80;
+      --warning: #fbbf24;
+      --error: #f87171;
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-5 min-w-0">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+        <div class="space-y-1 min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">Mar 4–16, 2027</span>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">13 Days · 4 Regions</span>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium border border-[var(--warning)] text-[var(--warning)]">Optimized 13-Day Itinerary</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)]">Japan Trip Plan · Mar 4–16, 2027</h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Tokyo Marathon (Mar 7) · Mt. Fuji Onsen Overnight (Mar 8–9) · Kyoto / Uji / Nara + Omizutori (Mar 9–13) · Osaka Haru Basho Sumo Day 1 (Mar 14)</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="theme-toggle" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 transition cursor-pointer">
+            Dark Mode
+          </button>
+          <button type="button" id="toggle-alerts-banner" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 transition cursor-pointer">
+            Booking Alerts (3 Urgent)
+          </button>
+        </div>
+      </div>
+
+      <!-- Confirmed Flights & Hotel Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-[var(--border)]">
+        <div class="rounded-lg bg-[var(--content)] border border-[var(--card-border)] p-3 space-y-1">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-semibold text-[var(--foreground)]">Outbound Flight</span>
+            <span class="font-mono text-[var(--success)]">Booked</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]">Depart Wed Mar 3 → Arrive <strong class="text-[var(--foreground)]">Tokyo Haneda (HND) Thu Mar 4, 2:35 PM</strong></div>
+        </div>
+        <div class="rounded-lg bg-[var(--content)] border border-[var(--warning)] p-3 space-y-1">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-semibold text-[var(--foreground)]">Moxy Tokyo Kinshicho</span>
+            <span class="font-mono text-[var(--warning)]">Overlap Flag!</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]">Current stay Mar 4–9 → <strong class="text-[var(--warning)]">Shorten to Mar 4–8</strong> for Fuji overnight</div>
+        </div>
+        <div class="rounded-lg bg-[var(--content)] border border-[var(--card-border)] p-3 space-y-1">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-semibold text-[var(--foreground)]">Return Flight</span>
+            <span class="font-mono text-[var(--success)]">Booked</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]">Tue Mar 16: <strong class="text-[var(--foreground)]">Osaka (ITM) 11:00 AM</strong> → HND → US</div>
+        </div>
+      </div>
+
+      <!-- Urgent Alert Drawer (collapsible) -->
+      <div id="urgent-drawer" class="rounded-lg border border-[var(--warning)] bg-[var(--content)] p-3 space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-xs font-semibold text-[var(--warning)] uppercase tracking-wide">Actionable Right Now (Dec 1, 2026) &amp; Key Catches</span>
+          <button id="close-drawer" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">Hide</button>
+        </div>
+        <ul class="text-xs text-[var(--foreground)] space-y-1.5 list-disc pl-4">
+          <li><strong>Tokyo Marathon Friendship Run 2027 (Sat Mar 6, Asakusa 5K):</strong> Overseas registration <em>just opened Dec 1, 2026</em> (first-come, ¥9,900).</li>
+          <li><strong>Kawaguchiko Fuji Ryokan (Mon Mar 8):</strong> <strong>Kozantei Ubuya</strong> opens March inventory ~3 months ahead on the 1st of the month (<strong>Dec 1, 2026!</strong>); <strong>Konansou / Kukuna / La Vista</strong> are open now.</li>
+          <li><strong>Custom Spots Scratchpad:</strong> Use the <strong>Add Custom Spots</strong> tab anytime to slot extra restaurants, bars, or neighborhoods into any day (saves locally in your browser).</li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Primary Navigation Tabs -->
+    <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 border-b border-[var(--border)]" role="tablist">
+      <button data-tab="itinerary" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">Day-by-Day Plan</button>
+      <button data-tab="swaps" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]">Key Route Optimizations</button>
+      <button data-tab="stays" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]">Stays &amp; Titanium Perks</button>
+      <button data-tab="food" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]">Food, Bars &amp; Culture</button>
+      <button data-tab="bookings" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]">Booking Checklist</button>
+      <button data-tab="docspots" class="tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]">Add Custom Spots</button>
+    </nav>
+
+    <!-- TAB 1: DAY-BY-DAY PLAN -->
+    <section id="tab-itinerary" class="tab-panel space-y-4">
+      <!-- Region Filter + Route Toggle -->
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+          <button data-region="all" class="region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">All 13 Days</button>
+          <button data-region="tokyo" class="region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Tokyo (Mar 4–8)</button>
+          <button data-region="fuji" class="region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Mt. Fuji (Mar 8–9)</button>
+          <button data-region="kyoto" class="region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Kyoto / Uji / Nara (Mar 9–13)</button>
+          <button data-region="osaka" class="region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Osaka &amp; Sumo (Mar 14–16)</button>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <span class="text-[var(--muted-foreground)]">Mar 9 Route:</span>
+          <div class="inline-flex rounded-lg border border-[var(--border)] overflow-hidden">
+            <button id="route-direct" class="px-2.5 py-1 text-xs font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">Direct Fuji→Kyoto</button>
+            <button id="route-tokyo" class="px-2.5 py-1 text-xs font-medium cursor-pointer bg-[var(--card)] text-[var(--muted-foreground)]">Via Tokyo (Alt)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day Strip Selector -->
+      <div id="day-strip" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+
+      <!-- Master-Detail Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <!-- Day Cards List (Desktop left / Mobile scrollable or selected) -->
+        <div id="day-list" class="lg:col-span-4 space-y-2 min-w-0 hidden lg:block"></div>
+
+        <!-- Selected Day Detail Pane -->
+        <div id="day-detail" class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4 min-w-0"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KEY ROUTE OPTIMIZATIONS -->
+    <section id="tab-swaps" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="space-y-1">
+          <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">7 High-Impact Route &amp; Logistics Optimizations</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Every single catch below was verified against March 2027 schedules, train timetables, marathon cutoffs, and day-of-week closures.</p>
+        </div>
+        <div id="swaps-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: STAYS & TITANIUM PERKS -->
+    <section id="tab-stays" class="tab-panel hidden space-y-4">
+      <div id="stays-content" class="space-y-4"></div>
+    </section>
+
+    <!-- TAB 4: FOOD, BARS & CULTURE -->
+    <section id="tab-food" class="tab-panel hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <button data-food-filter="all" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">All Picks</button>
+          <button data-food-filter="Tokyo" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Tokyo</button>
+          <button data-food-filter="Kyoto / Uji" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Kyoto / Uji</button>
+          <button data-food-filter="Osaka" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Osaka</button>
+          <button data-food-filter="Bar" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Hidden &amp; Vinyl Bars</button>
+          <button data-food-filter="Plum" class="food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">March Plum Blossoms</button>
+        </div>
+        <input id="food-search" type="text" placeholder="Filter spots, dishes, bars..." class="px-3 py-1.5 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] placeholder-[var(--placeholder)] w-full sm:w-56" />
+      </div>
+      <div id="food-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+    </section>
+
+    <!-- TAB 5: BOOKING CHECKLIST -->
+    <section id="tab-bookings" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">Master Booking Timeline (Dec 2026 → Mar 2027)</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Interactive checklist — progress saves automatically in your browser.</p>
+          </div>
+          <div id="booking-progress" class="text-xs font-mono font-semibold text-[var(--primary)]">0 / 0 done</div>
+        </div>
+        <div class="w-full h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+          <div id="booking-bar" class="h-full bg-[var(--primary)] transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <div id="bookings-list" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: MY TOKYO DOC SPOTS -->
+    <section id="tab-docspots" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+        <div class="space-y-1">
+          <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">Add Custom Spots to Any Day</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Drop extra restaurants, coffee shops, bars, or neighborhoods here to slot them straight into any day's timeline (saved locally in your browser).</p>
+        </div>
+        <form id="add-spot-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+          <input id="spot-name" type="text" required placeholder="Spot name (e.g. Afuri Ramen, Bar High Five)" class="sm:col-span-4 px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]" />
+          <select id="spot-day" class="sm:col-span-3 px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]"></select>
+          <input id="spot-note" type="text" placeholder="Neighborhood / note" class="sm:col-span-3 px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]" />
+          <button type="submit" class="sm:col-span-2 px-3 py-2 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer hover:opacity-90">Add Spot</button>
+        </form>
+        <div id="custom-spots-list" class="space-y-2"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const DAYS = [
+      {
+        id: 'mar4', date: 'Thu, Mar 4', shortDate: 'Mar 4', dow: 'Thu', region: 'tokyo', city: 'Tokyo (East)',
+        title: 'Arrival & East Tokyo Jet-Lag Reset',
+        badge: 'Arrival · HND 2:35 PM',
+        badgeTone: 'primary',
+        hotel: 'Moxy Tokyo Kinshicho (Check-in 3 PM)',
+        origDraft: 'Arrive 2:35 PM, settle in, Shibuya / Harajuku light.',
+        swarmNote: 'Swap Shibuya/Harajuku out on arrival night: Moxy is in East Tokyo (Kinshicho). Stay local to save legs & energy—Senso-ji illuminated at night is 15 min away with zero crowds, and Tokyo-famous Madai Ramen Mengyo is a 6-min walk from Moxy.',
+        blocks: [
+          { time: '2:35 PM', title: 'Land at Tokyo Haneda (HND Terminal 3)', tag: 'Flight', detail: 'Arrive at Haneda T3 (2:35 PM). Clear immigration/customs, grab Suica/PASMO on Apple Wallet, pick up pocket Wi-Fi or activate eSIM.' },
+          { time: '3:45 PM', title: 'Direct Airport Limousine Bus → Kinshicho Station', tag: 'Transit', detail: 'Keikyu/Limousine Bus from HND T3 straight to Kinshicho (~35–50 min, ~¥1,200). Zero subway stairs with luggage; 5-min walk to Moxy Tokyo Kinshicho.' },
+          { time: '4:45 PM', title: 'Check-in & Refresh at Moxy Tokyo Kinshicho', tag: 'Stay', detail: 'Confirm Yamato Takkyubin luggage forwarding procedure at the front desk for Mon Mar 8 → Kyoto. Complimentary welcome cocktail at Moxy bar.' },
+          { time: '6:15 PM', title: 'Illuminated Senso-ji Temple & Sumida River Stroll', tag: 'Culture', detail: '15 min from Moxy (Hanzomon → Oshiage or short taxi). Pagoda & Kaminarimon glow at night without daytime tour crowds.' },
+          { time: '7:45 PM', title: 'Dinner: Madai Ramen Mengyo (Kinshicho Honten)', tag: 'Food', detail: '6-min walk from Moxy (2-8-8 Kotobashi; daily until 9 PM, Suica/cards accepted). Smoked sea bream broth + zosui rice set. Early lights out for jet lag!' }
+        ]
+      },
+      {
+        id: 'mar5', date: 'Fri, Mar 5', shortDate: 'Mar 5', dow: 'Fri', region: 'tokyo', city: 'Tokyo (Bay → West)',
+        title: 'teamLab Planets + Marathon Expo + Shimokitazawa & Hidden Bars',
+        badge: 'Major Swap · Saves 90m',
+        badgeTone: 'warning',
+        hotel: 'Moxy Tokyo Kinshicho',
+        origDraft: 'teamLab Planets, kintsugi, Shimokitazawa, ramen + hidden bars.',
+        swarmNote: 'BIG WIN: Pair teamLab Planets (Shin-Toyosu) with Tokyo Marathon Expo (Tokyo Big Sight)—they are only 13 min apart on the Yurikamome! Locking in race bibs Friday dodges peak Saturday Expo crowds & 5:30 PM cutoff, and moving Kintsugi to Sat afternoon protects taper legs.',
+        blocks: [
+          { time: '8:30 AM', title: 'teamLab Planets TOKYO (Shin-Toyosu)', tag: 'Experience', detail: 'Book 8:30 or 9:00 AM entry (opens late Dec 2026). 15-min taxi (~¥3,500) or 28-min metro from Kinshicho. Wear shorts/rollable pants for water rooms.' },
+          { time: '11:30 AM', title: 'Tokyo Marathon 2027 EXPO & Bib Pickup (Tokyo Big Sight)', tag: 'Marathon', detail: '13 min direct from Shin-Toyosu on Yurikamome (¥230–280). BRING PHYSICAL PASSPORT + My Entry Bib Confirmation! Pick up bib & gear while Friday lines are manageable.' },
+          { time: '1:30 PM', title: 'Drop Expo Kit at Moxy + 60-Min Feet-Up Reset', tag: 'Taper', detail: 'Quick lunch en route (Toyosu sushi or Kinshicho), drop race bag at Moxy, and elevate legs before evening.' },
+          { time: '3:00 PM', title: 'Shimokitazawa + Optional Hanegi Park Plums', tag: 'Explore', detail: 'Stroll Bonus Track (indie food/bookstores), vintage thrift lanes, Disk Union vinyl, Bear Pond Espresso. Optional 10-min walk to Hanegi Park (~670 late-blooming plum trees).' },
+          { time: '6:30 PM', title: 'Ramen Dinner: Chukasoba Kotetsu or Ten to Sen', tag: 'Food', detail: 'Refined shoyu ramen (Kotetsu) or bold spice ramen (Ten to Sen) in Shimokitazawa—or hop 10 min to Ebisu.' },
+          { time: '8:15 PM', title: 'Hidden / Vinyl Listening Bars (1–2 Drinks Max, Pre-Race!)', tag: 'Bars', detail: 'Pick one cluster: Little Soul Cafe (Shimokitazawa vinyl soul/jazz), OR Ebisu/Shibuya trio: Banten (JBL vinyl bar, TableCheck), Janai Coffee (riddle speakeasy), Bar Trench (walk-in herbal cocktails), or The Bellwood (Oku-Shibuya).' }
+        ]
+      },
+      {
+        id: 'mar6', date: 'Sat, Mar 6', shortDate: 'Mar 6', dow: 'Sat', region: 'tokyo', city: 'Tokyo (East → Marunouchi)',
+        title: 'Shakeout Run, Kameido Plums, Seated Kintsugi & Carb-Load',
+        badge: 'Taper Day · Low Steps',
+        badgeTone: 'success',
+        hotel: 'Moxy Tokyo Kinshicho',
+        origDraft: 'Expo, shakeout run, early dinner / early bed.',
+        swarmNote: 'With Expo already done Friday, Saturday becomes an elite low-step taper day right around your hotel: Friendship Run 5K (Asakusa) or Kameido Tenjin plums (15-min walk!), wide Hanayama Udon lunch, seated 90-min Kintsugi in Asakusa, and early carb-load dinner.',
+        blocks: [
+          { time: '9:00 AM', title: 'Shakeout Run + Kameido Tenjin Plum Blossoms', tag: 'Marathon', detail: 'Option A: Official Tokyo Marathon Friendship Run 2027 (5K in Asakusa, 10 AM wave — entry opened Dec 1, 2026!). Option B: Easy 3–5K along Sumida River + Kameido Tenjin Shrine (~300 plum trees framing Tokyo Skytree, 15-min walk from Moxy!).' },
+          { time: '11:30 AM', title: 'Carb Lunch: Godaime Hanayama Udon (Nihonbashi)', tag: 'Food', detail: '10 min from Kinshicho. Ultra-wide silky flat udon—note Sat/Sun is LUNCH ONLY (11 AM–4 PM), making Saturday midday the perfect slot.' },
+          { time: '2:00 PM', title: 'Seated Kintsugi Workshop — Tsugu Tsugu (Asakusa)', tag: 'Culture', detail: 'Authentic natural urushi lacquer + 23K gold, English-guided 90-min session (book Jan 2027 on kintsugi-kit.com). Zero standing/walking—ideal 18h before marathon!' },
+          { time: '5:30 PM', title: 'Early Carb-Load Dinner (Marunouchi / Tokyo Sta.)', tag: 'Food', detail: 'TsuruTonTan BIS TOKYO (Marunouchi TOKIA B1F, giant artisanal udon bowls—note Ginza branch closed!) OR Amalfi MODERNA / SABATINI di Firenze (TableCheck Italian). 8 min direct back to Kinshicho on JR Sobu Rapid.' },
+          { time: '8:00 PM', title: 'Lay Out Race Kit, Pin Bib & Lights Out', tag: 'Marathon', detail: 'Confirm whether paid Baggage Check ($12) was selected at entry; if not, pack throwaway warm layers + Suica/phone in race pockets.' }
+        ]
+      },
+      {
+        id: 'mar7', date: 'Sun, Mar 7', shortDate: 'Mar 7', dow: 'Sun', region: 'tokyo', city: 'Tokyo',
+        title: 'TOKYO MARATHON 2027 + Post-Race Soak & Celebratory Feast',
+        badge: 'RACE DAY · 26.2 mi',
+        badgeTone: 'error',
+        hotel: 'Moxy Tokyo Kinshicho',
+        origDraft: 'TOKYO MARATHON.',
+        swarmNote: 'Moxy Kinshicho is secretly an A+ marathon hotel: direct 25-min Sobu train to Shinjuku start, and an 8-min direct Sobu Rapid ride back from the Tokyo Station finish! Note: Many top Ginza sushi spots are closed Sundays—all dinner picks below are verified OPEN Sunday.',
+        blocks: [
+          { time: '6:55 AM', title: 'Depart Moxy → Shinjuku Start Line (Tocho)', tag: 'Transit', detail: 'JR Chuo-Sobu Line (yellow local) direct Kinshicho → Shinjuku (25 min, zero transfers) + 10-min walk to West Exit. NEVER take a taxi (road closures). Gates & bag drop close strictly at 8:45 AM!' },
+          { time: '9:10 AM', title: 'TOKYO MARATHON 2027 START!', tag: 'Marathon', detail: 'Corral closes 8:55 AM, gun 9:10 AM. Spectator superpower: Course passes Asakusa Kaminarimon (~18 km) & Ryogoku (~21 km, 1 stop from Moxy!). Finishes on Gyoko-dori in front of Tokyo Station.' },
+          { time: '2:00 PM', title: '8-Min Direct Ride to Moxy → Shower, Rest & Optional Kogane-yu', tag: 'Recovery', detail: 'Walk into Tokyo Station underground JR Sobu Rapid → 8 min to Kinshicho! Shower/nap, or hit Kogane-yu (6-min walk, iconic craft sauna/sento — open Sunday until 12:30 AM, CLOSED Monday!).' },
+          { time: '7:00 PM', title: 'Celebratory Post-Marathon Dinner (Verified Open Sun!)', tag: 'Food', detail: 'Top Picks (book Jan–Feb 2027): USHIGORO Ginza / USHIGORO S. Ginza (A5 wagyu yakiniku, private rooms), Yakiniku Jumbo Hongo, OR Manten Sushi Marunouchi (20-course omakase ¥8,800 steps from finish line!).' },
+          { time: '9:15 PM', title: 'Victory Toast: Virtù (Four Seasons Otemachi, 39F)', tag: 'Bars', detail: 'World’s 50 Best #48, open Sundays 5 PM–12 AM, walk-ins welcome, sweeping East Tokyo/Skytree views. 10-min cab back to Moxy.' }
+        ]
+      },
+      {
+        id: 'mar8', date: 'Mon, Mar 8', shortDate: 'Mar 8', dow: 'Mon', region: 'fuji', city: 'Tokyo → Kawaguchiko',
+        title: 'Takkyubin Bags, Shibuya SAUNAS & Highway Bus to Mt. Fuji Onsen',
+        badge: 'Transit Catch · No PM Train',
+        badgeTone: 'warning',
+        hotel: 'Kawaguchiko Fuji-View Ryokan (Ubuya / Konansou / Kukuna / La Vista)',
+        origDraft: 'Recovery — Shibuya Saunas, then train to Kawaguchiko in the afternoon.',
+        swarmNote: 'THREE BIG CATCHES: (1) Shorten Moxy checkout to Mon Mar 8 & ship big suitcases via Yamato Takkyubin straight to Kyoto! (2) Kogane-yu is closed 2nd Monday (Mar 8), so Shibuya SAUNAS is the exact right call. (3) JR Fuji Excursion trains only run in the morning (last train 10:30 AM)—take the direct highway bus from Shibuya Mark City (5-min walk from SAUNAS)!',
+        blocks: [
+          { time: '8:30 AM', title: 'Check Out Moxy & Ship Big Suitcases to Kyoto (Takkyubin)', tag: 'Logistics', detail: 'Pack 1-night weekender (down jacket, beanie, gloves, recovery slides). Drop big bags with Yamato Takkyubin before 10 AM (~¥2,500–¥3,200/bag) for next-day delivery to your Kyoto hotel.' },
+          { time: '9:30 AM', title: 'Post-Marathon Recovery at Shibuya SAUNAS', tag: 'Recovery', detail: 'Direct Hanzomon Line Kinshicho → Shibuya (30 min); stash daypacks in Shibuya lockers. Mar 8 is an EVEN day: Men = WOODS, Women = LÄMPI (gender-separated, tattoo-friendly, walk-in only). 8–9:59 AM Morning Plan ¥1,900 (80m) or Day Plan ¥3,200.' },
+          { time: '12:00 PM', title: 'Easy Lunch in Shibuya + Walk to Mark City 5F', tag: 'Food', detail: 'Grab ramen/sushi/coffee near Shibuya Mark City (5-min walk from Shibuya SAUNAS).' },
+          { time: '1:00 PM', title: 'Direct Highway Bus: Shibuya Mark City → Kawaguchiko', tag: 'Transit', detail: '1:00 PM bus arrives 3:07 PM (backup 2:00 PM → 4:07 PM). ¥2,100 online (book Feb 8, 2027 on highway-buses.jp / sekitori.jp). Beats ryokan shuttle cutoffs (6 PM) & kaiseki dinner (7 PM). *(Rain/snow rail backup: JR Kaiji to Otsuki + Fujikyu Rail.)*' },
+          { time: '3:30 PM', title: 'Optional Kubota Itchiku Museum (Closed Tue!) & Ryokan Check-in', tag: 'Stay', detail: 'If taking the 1:00 PM bus, Kubota Itchiku Art Museum (last entry 4:00 PM, CLOSED Tuesdays!) is doable before checking into your Fuji-view onsen ryokan for kaiseki dinner & hot-spring soak.' }
+        ]
+      },
+      {
+        id: 'mar9', date: 'Tue, Mar 9', shortDate: 'Mar 9', dow: 'Tue', region: 'fuji', city: 'Mt. Fuji → Kyoto',
+        title: 'Dawn Mt. Fuji Reflection, Lake Kawaguchiko & Direct Bullet Train to Kyoto',
+        badge: 'Direct Route · Saves 2.5h',
+        badgeTone: 'success',
+        hotel: 'Kyoto Hotel (Mitsui / Westin Miyako / Chapter Kyoto)',
+        origDraft: 'Fuji overnight — dawn at Chureito Pagoda, Lake Kawaguchiko, Mt. Tenjo, Fuji-view onsen, back to Tokyo that evening.',
+        swarmNote: 'ROUTE UPGRADE: Going back to Tokyo Tue night forces an awkward 1-night Tokyo hotel (Moxy ends Mar 9) and wastes ~2.5h + ¥3–5k/pp. Take the Mishima-Kawaguchiko Liner bus (90m) → Tokaido Shinkansen Hikari straight to Kyoto! Also: 398 steps at Chureito Pagoda hit peak 48h marathon DOMS—use the paved zigzagging slope road only if Fuji is clear at 5:45 AM.',
+        directBlocks: [
+          { time: '5:45 AM', title: 'Live Fuji Check + Dawn Golden Hour (Sunrise 6:05 AM)', tag: 'Nature', detail: 'Temps near freezing (−2°C to +1°C). Check isfujivisible.com from your window! Best clear window is 6:00–8:30 AM before clouds build.' },
+          { time: '6:15 AM', title: 'Gentle Dawn Views (or Paved Chureito Approach)', tag: 'Explore', detail: 'Zero-stair magic: Ryokan private bath / Ubuyagasaki Peninsula (Sakasa Fuji reflection) + Oishi Park. If doing Chureito Pagoda (~15-min taxi), take the PAVED ZIGZAG ROAD alongside the 398 stairs to save sore marathon quads on the descent!' },
+          { time: '8:30 AM', title: 'Japanese Ryokan Breakfast + Mt. Tenjo Ropeway', tag: 'Experience', detail: '3-min Panoramic Ropeway cable car (opens 8:30 AM, ¥1,000 RT) for elevated Fuji + lake views without hiking. Grab Hoto Fudo noodles for lunch by the station.' },
+          { time: '1:20 PM', title: 'Fujikyu Mishima-Kawaguchiko Liner → Mishima North Exit', tag: 'Transit', detail: 'Direct bus (90 min, ¥2,500 web via sekitori.jp; book Feb 9, 2027). Exit at MISHIMA NORTH EXIT (Shinkansen side). *(Later option: 3:00 PM bus → 5:46 PM Hikari → 7:37 PM Kyoto.)*' },
+          { time: '3:46 PM', title: 'Hikari Shinkansen Direct to Kyoto (Arrives 5:37 PM!)', tag: 'Transit', detail: '1h 51m (¥11,110 SmartEX; book Feb 9, 2027 10 AM JST). Big suitcases forwarded Monday are already waiting at your Kyoto hotel! Check in, stroll Pontocho Alley, and enjoy an easy Kyoto izakaya dinner.' }
+        ],
+        tokyoBlocks: [
+          { time: '5:45 AM', title: 'Live Fuji Check + Dawn Golden Hour (Sunrise 6:05 AM)', tag: 'Nature', detail: 'Temps −2°C to +1°C. Best Fuji visibility is 6:00–8:30 AM. Check isfujivisible.com before heading out.' },
+          { time: '6:15 AM', title: 'Chureito Pagoda (Use Paved Slope!) or Lakeside Reflection', tag: 'Explore', detail: '48h post-marathon DOMS alert: Chureito has 398 steep steps—use the paved zigzagging slope road to protect knees/quads, or enjoy flat Ubuyagasaki Peninsula / Oishi Park.' },
+          { time: '8:30 AM', title: 'Ryokan Breakfast, Mt. Tenjo Ropeway & Onsen Soak', tag: 'Experience', detail: 'Panoramic Ropeway (opens 8:30 AM), Oishi Park coffee, Hoto Fudo lunch, and day-use Fuji-view onsen.' },
+          { time: '4:30 PM', title: 'Fuji Excursion / Highway Bus Back to Tokyo', tag: 'Transit', detail: '⚠️ Requires booking an extra 1-night Tokyo hotel for Tue Mar 9–10 (since Moxy checks out Mar 9) and adds ~2.5h total backtracking before Wed morning Shinkansen.' }
+        ]
+      },
+      {
+        id: 'mar10', date: 'Wed, Mar 10', shortDate: 'Mar 10', dow: 'Wed', region: 'kyoto', city: 'Kyoto (Central & Gion)',
+        title: 'Full Kyoto Day: Nishiki Market, Imperial Plums, Gion & Hidden Bars',
+        badge: 'Bonus Full Day!',
+        badgeTone: 'primary',
+        hotel: 'Kyoto Hotel (Mitsui / Westin Miyako / Chapter Kyoto)',
+        origDraft: 'Shinkansen to Kyoto.',
+        swarmNote: 'By arriving direct from Fuji Tue evening, Wed Mar 10 becomes a relaxed, zero-transit full Kyoto immersion day! (If taking the original Tue-Tokyo option, take a 7:30–8:00 AM Nozomi and jump in at Nishiki Market lunch.)',
+        directBlocks: [
+          { time: '9:30 AM', title: 'Leisurely Titanium Breakfast + Kyoto Gyoen Plum Grove', tag: 'Nature', detail: 'Wake up fresh in Kyoto! Stroll the free, uncrowded Ume-bayashi plum grove (~200 trees) in Kyoto Imperial Palace Park.' },
+          { time: '12:00 PM', title: 'Nishiki Market Tasting & Kawaramachi Craft Shops', tag: 'Food', detail: 'Graze through Kyoto’s 400-year-old kitchen: yuba, dashimaki tamago, roasted chestnuts, pickled veggies, and Japanese knives (Aritsugu).' },
+          { time: '3:00 PM', title: 'Gion Shirakawa, Hanamikoji & Yasaka Shrine', tag: 'Culture', detail: 'Cross Kamo River for willow-lined canals, machiya teahouses, and golden hour through historic Gion alleys.' },
+          { time: '6:30 PM', title: 'Dinner: Kyoto Kaiseki or Obanzai Classic', tag: 'Food', detail: 'Gion Karyo / Kikunoi Roan (refined kaiseki, book 1–2 mos out) OR Obanzai Menami / Mukade-ya Honten (cozy traditional Kyoto small plates).' },
+          { time: '9:00 PM', title: 'Kiyamachi / Pontocho Cocktail Bar Crawl', tag: 'Bars', detail: 'Bar K6 (legendary whisky library, walk-in), L’Escamoteur (19th-c. alchemy bar, arrive at 7 PM or late), Bee’s Knees (unmarked "Book Store" speakeasy), or Nokishita711 (botanical liquid cuisine, TableCheck).' }
+        ],
+        tokyoBlocks: [
+          { time: '8:00 AM', title: 'Nozomi Shinkansen: Tokyo Station → Kyoto (2h 15m)', tag: 'Transit', detail: 'Reserve Seat E (right side) on SmartEX for Mt. Fuji views ~45 min out of Tokyo. ¥14,170 reserved.' },
+          { time: '11:00 AM', title: 'Drop Bags at Kyoto Hotel → Nishiki Market Lunch', tag: 'Food', detail: 'Explore Nishiki Market & Kyoto Gyoen plum grove.' },
+          { time: '3:30 PM', title: 'Gion Shirakawa, Hanamikoji & Pontocho', tag: 'Culture', detail: 'Afternoon machiya stroll across the Kamo River.' },
+          { time: '7:00 PM', title: 'Kyoto Dinner + Kiyamachi Hidden Bars', tag: 'Bars', detail: 'Obanzai Menami or Gion Karyo → Bar K6 / Bee’s Knees / L’Escamoteur.' }
+        ]
+      },
+      {
+        id: 'mar11', date: 'Thu, Mar 11', shortDate: 'Mar 11', dow: 'Thu', region: 'kyoto', city: 'Kyoto (Arashiyama & North)',
+        title: 'Arashiyama Bamboo & Temples, Kitano Tenmangu 1,500 Plums & Pontocho',
+        badge: 'Unlocked Full Day',
+        badgeTone: 'success',
+        hotel: 'Kyoto Hotel (Night 3 of 4)',
+        origDraft: 'Fushimi Inari at dawn, tea ceremony + pottery, Nara Omizutori fire festival that night.',
+        swarmNote: 'By moving Uji + Nara + Omizutori to Sat Mar 13 with the JW Marriott Nara overnight, Thu Mar 11 opens up as a relaxed full West/North Kyoto day—hitting Arashiyama early and Kitano Tenmangu’s 1,500-tree plum garden!',
+        blocks: [
+          { time: '8:00 AM', title: 'Arashiyama Bamboo Grove, Tenryu-ji & Otagi Nenbutsu-ji', tag: 'Culture', detail: 'Beat crowds to the Bamboo Grove & UNESCO Tenryu-ji zen garden, then take a 10-min taxi up to Otagi Nenbutsu-ji (1,200 whimsical mossy stone rakan statues) and walk gently downhill through Saga-Toriimoto preserved street.' },
+          { time: '12:30 PM', title: 'Riverside Lunch + % Arabica Coffee in Arashiyama', tag: 'Food', detail: 'Soba at Arashiyama Yoshimura overlooking Togetsukyo Bridge, or tofu kaiseki.' },
+          { time: '2:30 PM', title: 'Kitano Tenmangu Shrine — 1,500 Plum Trees (Hana no Niwa)', tag: 'Nature', detail: 'Quick Randen tram or 15-min taxi from Arashiyama. Kyoto’s #1 mid-March plum garden; includes tea & wagashi sweet inside the grove.' },
+          { time: '6:30 PM', title: 'Dinner in Gion / Pontocho + Hidden Bars', tag: 'Food', detail: 'Gion Kon (kappo), Kombu-to-Men Kiichi (reservation kombu ramen), or Pontocho yakitori → nightcap at Nokishita711 (TableCheck) or Bar K6.' }
+        ]
+      },
+      {
+        id: 'mar12', date: 'Fri, Mar 12', shortDate: 'Mar 12', dow: 'Fri', region: 'kyoto', city: 'Kyoto (Fushimi & Higashiyama)',
+        title: 'Dawn Fushimi Inari, Jonangu Weeping Plums, Tea & Pottery + Monk/Badu',
+        badge: 'Kyoto Finale · Monk Night',
+        badgeTone: 'success',
+        hotel: 'Kyoto Hotel (Night 4 of 4)',
+        origDraft: 'Kyoto / Uji matcha day.',
+        swarmNote: 'Kept Friday in Kyoto specifically so you can book Monk (open Tue–Fri dinner only!) or its sister spot Badu. Pairs Camellia Tea Ceremony + Zuiko Kiln Pottery just 5 min apart in Higashiyama.',
+        blocks: [
+          { time: '6:30 AM', title: 'Fushimi Inari Taisha at Dawn (Crowd-Free Torii)', tag: 'Culture', detail: '8–10 min via Keihan Line to Fushimi-Inari (or 5 min JR). Hike 35–40 min to Yotsutsuji panoramic viewpoint & descend the quiet bamboo back-trail by 8:30 AM.' },
+          { time: '9:00 AM', title: 'Jonangu Shrine Weeping Plums & Camellias (10-min taxi)', tag: 'Nature', detail: '150 weeping shidare-ume over moss & fallen red camellias (festival ~Feb 20–Mar 20). Stunning mid-March petal carpets!' },
+          { time: '11:30 AM', title: 'Higashiyama Lanes, Kiyomizu-dera & Lunch', tag: 'Explore', detail: 'Stroll Sannenzaka & Ninenzaka; grab lunch at Gion Duck Noodles or Kiyomizu area soba/tofu.' },
+          { time: '2:00 PM', title: 'Back-to-Back Workshops: Camellia Tea Ceremony + Zuiko Kiln Pottery', tag: 'Experience', detail: '5 min apart near Kiyomizu-dera! 45-min English Urasenke tea ceremony at Camellia Flower Teahouse → electric potter’s wheel at 250-yr heritage Zuiko Kiln (fired & shipped via DHL in 7–10 wks).' },
+          { time: '5:30 PM', title: 'Sunset Cocktails at K36 Rooftop → Dinner at Monk or Badu', tag: 'Food', detail: 'Golden-hour views of Yasaka Pagoda at K36 → Dinner on Philosopher’s Path at Monk (wood-fired Kyoto veg/pizza omakase; Tue–Fri only; book Jan 12 @ 12 PM JST!) OR sister restaurant Badu (opened 2025, way easier to book!). Optional empty Ninenzaka night stroll after.' }
+        ]
+      },
+      {
+        id: 'mar13', date: 'Sat, Mar 13', shortDate: 'Mar 13', dow: 'Sat', region: 'kyoto', city: 'Kyoto → Uji → Nara (Overnight)',
+        title: 'Uji Matcha + Nara Temples + Omizutori Fire Festival + JW Marriott Nara',
+        badge: 'JW Marriott Nara Overnight!',
+        badgeTone: 'warning',
+        hotel: 'JW Marriott Hotel Nara (Titanium Lounge + Breakfast)',
+        origDraft: 'Nara day (after separate Thu night Nara & Fri Uji trips).',
+        swarmNote: 'LINEAR PERFECTION: Ship big suitcases from Kyoto straight to your Osaka hotel via Takkyubin Sat morning! Ride JR Nara Line south once: Uji AM → Nara PM → Omizutori 7:00 PM (stationary views, calmer than Fri climax) → 10-min taxi straight to JW Marriott Nara’s Executive Lounge & pool—zero backtracking to Kyoto!',
+        blocks: [
+          { time: '8:30 AM', title: 'Check Out Kyoto & Ship Big Bags to Osaka (Takkyubin)', tag: 'Logistics', detail: 'Forward rolling suitcases via Yamato Takkyubin straight to your Osaka hotel (~¥2,500/bag) so you explore Uji & Nara with just an overnight pack.' },
+          { time: '9:15 AM', title: 'JR Nara Line: Kyoto → JR Uji (17 min) — Matcha & Byodoin', tag: 'Culture', detail: 'Arrive 9:35 AM; pull digital waitlist ticket at Nakamura Tokichi Honten by 9:45 AM sharp! Bamboo Nama-cha Jelly & matcha soba → Byodoin Phoenix Hall (¥700) → Omotesando tea street.' },
+          { time: '1:15 PM', title: 'Continue South: JR Uji → JR Nara (28 min) → Drop Pack at JW Marriott', tag: 'Stay', detail: 'Quick taxi or hotel shuttle to JW Marriott Hotel Nara (near Shin-Omiya / Convention Center). Check in, grab a Titanium Executive Lounge coffee, then head to Nara Park (~10-min shuttle/taxi).' },
+          { time: '2:45 PM', title: 'Nara Park Deer, Todai-ji Great Buddha & Kasuga Taisha', tag: 'Culture', detail: 'Bow to Nara Park deer → Todai-ji Daibutsuden (closes 5:00 PM) → lantern forest of Kasuga Taisha → early dinner/snacks along Naramachi or Higashimuki.' },
+          { time: '6:15 PM', title: 'Omizutori Fire Festival (Otaimatsu) at Todai-ji Nigatsu-do', tag: 'Festival', detail: 'Free, no tickets! Sat Mar 13 runs 7:00–7:20 PM (10 giant 7m torches showering sparks off the balcony)—stationary viewing without Fri’s crush. Quick 10-min taxi back to JW Marriott Nara for Executive Lounge / Flying Stag drinks & hot tub.' }
+        ]
+      },
+      {
+        id: 'mar14', date: 'Sun, Mar 14', shortDate: 'Mar 14', dow: 'Sun', region: 'osaka', city: 'Nara → Osaka-Namba (36m Direct)',
+        title: 'Sunrise Empty Nara Park → Direct Train to Namba → HARU BASHO DAY 1 SUMO',
+        badge: 'SUMO DAY 1 · Confirmed!',
+        badgeTone: 'error',
+        hotel: 'Osaka Hotel (W Osaka / St. Regis / Osaka Marriott Miyako)',
+        origDraft: 'Osaka sumo — Haru Basho Day 1, Dotonbori.',
+        swarmNote: 'SEAMLESS BRIDGE: Wake up for a crowd-free morning stroll in Nara Park + Titanium breakfast at Silk Road Dining, then hop the 36-min DIRECT Kintetsu Rapid Express from Shin-Omiya straight to Osaka-Namba—dropping you 5 min from EDION Arena Osaka! CRITICAL: Sumo tickets go on sale Fri Feb 5, 2027 @ 8:00 PM EST.',
+        blocks: [
+          { time: '7:15 AM', title: 'Optional Crowd-Free Nara Park Morning + JW Titanium Breakfast', tag: 'Nature', detail: 'See Nara Park & Kasuga Taisha before day-trippers arrive, then enjoy full complimentary breakfast at Silk Road Dining.' },
+          { time: '10:30 AM', title: 'Direct Kintetsu Rapid Express: Shin-Omiya → Osaka-Namba (36 min)', tag: 'Transit', detail: '10-min walk from JW Marriott to Shin-Omiya Station → direct Kintetsu train to Osaka-Namba (zero transfers, ~¥650!). Drop overnight pack at Osaka hotel (big bags shipped from Kyoto are already waiting!).' },
+          { time: '12:00 PM', title: 'Pre-Sumo Street Food Grazing in Namba / Kuromon', tag: 'Food', detail: 'Grab takoyaki at Takoyaki Wanaka Namba (4-flavor ooiri sampler, open Sun!) and snacks in Kuromon Market before walking 5 min to EDION Arena.' },
+          { time: '1:45 PM', title: 'Haru Basho Day 1 (Shonichi) at EDION Arena Osaka', tag: 'Sumo', detail: 'Watch sekitori wrestlers arrive in kimono (~1:45 PM) → Juryo bouts (~2:15 PM) → Makuuchi top-division ring-entering (~3:40 PM) → Yokozuna dohyo-iri (~3:50 PM) → climax bouts until ~6:00 PM bow-twirling ceremony! (Get Chair S/A/B or splurge on a 4-seat Masu-seki box for 2.)' },
+          { time: '6:30 PM', title: 'Post-Sumo Feast in Hozenji Yokocho / Dotonbori (Open Sun!)', tag: 'Food', detail: 'Book Hozenji Sanpei (fluffy sujinegi-yaki in stone alley), Ajinoya Honten (TableCheck; closed Mon!), Fukutaro Honten (negiyaki), OR Chanko Nishinoryu (authentic sumo hotpot 5 min from arena, open Sun!). Walk neon Dotonbori canal + Glico sign.' },
+          { time: '9:00 PM', title: 'Minami Hidden Bars (Verified Open Sundays!)', tag: 'Bars', detail: 'Bar Nayuta (Amerika-mura 5F, occult door, bespoke no-menu cocktails, open daily) & Bible Club Osaka (Shinsaibashi basement pre-Prohibition speakeasy, open daily). Or Ura-Namba izakaya hop (Uoya Hidezou, Derailleur Brew Works).' }
+        ]
+      },
+      {
+        id: 'mar15', date: 'Mon, Mar 15', shortDate: 'Mar 15', dow: 'Mon', region: 'osaka', city: 'Osaka',
+        title: 'Osaka Castle Plum Grove, Shinsekai Kushikatsu, teamLab Botanical & Kitashinchi',
+        badge: 'Verify teamLab Mon Closure!',
+        badgeTone: 'warning',
+        hotel: 'Osaka Hotel',
+        origDraft: 'Osaka, teamLab Botanical Garden at night.',
+        swarmNote: 'CLOSURE ALERTS: (1) teamLab Botanical Garden Osaka switched to irregular Monday closures (including 3rd Mondays in 2027!)—verify Mon Mar 15 when March tickets drop in late Jan/Feb, with an instant backup ready. (2) Avoid Mon-closed Nishinomaru Garden & restricted Kizu Market indoor seating; Osaka Castle’s 1,245-tree Plum Grove IS open daily & peak mid-March!',
+        blocks: [
+          { time: '9:30 AM', title: 'Osaka Castle Park & Plum Grove (1,245 Trees — Peak Mid-March!)', tag: 'Nature', detail: 'Free & open 24/7! 105 varieties blooming right under Osaka Castle walls. Tour Osaka Castle Main Tower (open daily 9 AM–6 PM; skip Mon-closed Nishinomaru Garden).' },
+          { time: '12:00 PM', title: 'Shinsekai & Jan-Jan Yokocho — Kushikatsu Lunch', tag: 'Food', detail: 'Retro Showa neon alleys + lunch at Yaekatsu (open Mon 10:30 AM–8:30 PM; locals’ #1 crispy kushikatsu & doteyaki; backup: Daruma Sohonten).' },
+          { time: '2:30 PM', title: 'Horie / Orange Street, Doguyasuji Knives or Nakazakicho', tag: 'Explore', detail: 'Pick your vibe: Japanese chef knives & ceramics on Doguyasuji + Amerika-mura/Horie boutiques, OR indie vintage cafes in Nakazakicho + Umeda Sky Building views.' },
+          { time: '6:30 PM', title: 'teamLab Botanical Garden Osaka (Nagai Park)', tag: 'Experience', detail: 'Direct Midosuji Line Namba → Nagai (14 min) + 10-min walk. Dress warmly (~7–10°C outdoors). ⚠️ VERIFY Mon Mar 15 opening in late Jan/Feb 2027; if closed or raining, swap to Umeda Sky sunset + extra Kitashinchi dining (or shift teamLab to Sun Mar 14 @ 8 PM).' },
+          { time: '9:00 PM', title: 'Final Nightcap in Kitashinchi (Open Mondays!)', tag: 'Bars', detail: 'Bar, K (legendary whisky + vinyl jazz on tube amps, closed Sun — reserve 1 wk ahead!), BAR JUNIPER (craft gin + hand-carved ice), or CRAFTROOM (intimate 6-seat jazz counter).' }
+        ]
+      },
+      {
+        id: 'mar16', date: 'Tue, Mar 16', shortDate: 'Mar 16', dow: 'Tue', region: 'osaka', city: 'Osaka (ITM) → HND → Home',
+        title: 'Fly Home via ITM → HND (4h15m Haneda Food & Onsen Bonus)',
+        badge: 'Departure · ITM 11:00 AM',
+        badgeTone: 'primary',
+        hotel: 'Homebound',
+        origDraft: 'Fly home via ITM → HND.',
+        swarmNote: 'CRITICAL ITM RULE: Because the domestic ITM→HND leg connects to the international HND flight on one ticket, skip domestic self-service kiosks and go straight to the ANA International Connection Counter (ITM South Terminal 1F) so bags through-check all the way home!',
+        blocks: [
+          { time: '7:45 AM', title: 'Final Hotel Breakfast & Checkout', tag: 'Stay', detail: 'Check out by 8:30 AM.' },
+          { time: '8:40 AM', title: 'Airport Limousine Bus or Taxi → Osaka Itami (ITM South Terminal)', tag: 'Transit', detail: 'From Namba OCAT (25–35 min, ¥700–850) or Herbis Osaka/Umeda (~35 min) — OR 20–25 min taxi (~¥6k–¥8k) straight to ITM South Terminal (ANA).' },
+          { time: '9:35 AM', title: 'ANA International Connection Counter (ITM South 1F)', tag: 'Flight', detail: 'Do NOT use domestic self bag drop! Counter issues both boarding passes and through-checks luggage to your final destination (verify bag tags; hard cutoff 10:30 AM). Grab 551 Horai pork buns past security.' },
+          { time: '11:00 AM', title: 'Domestic Flight: Osaka (ITM) → Tokyo Haneda (HND T2, Arr 12:10 PM)', tag: 'Flight', detail: 'Bags transfer automatically to the international flight—skip T2 baggage claim! Take free landside Inter-Terminal Shuttle Bus (10 min) from T2 → T3.' },
+          { time: '12:45 PM', title: 'Haneda Airport Garden Final Feast & Optional Rooftop Onsen', tag: 'Food', detail: '4h15m layover! Walk directly from T3 2F to Haneda Airport Garden for Godaime Hanayama Udon, Unagi Kikukawa, last-minute souvenir shopping, or a pre-flight soak at Izumi Tenku no Yu rooftop onsen (reopens 12:30 PM).' },
+          { time: '2:35 PM', title: 'Clear HND T3 International Security → Board International Flight (4:25 PM)', tag: 'Flight', detail: 'Departs HND 4:25 PM for the flight home!' }
+        ]
+      }
+    ];
+
+    const SWAPS = [
+      {
+        title: '1. Shorten Moxy Kinshicho Checkout (Mar 9 → Mar 8)',
+        impact: 'Saves 1 unused hotel night + luggage hassle',
+        orig: 'Moxy is booked Mar 4–9, overlapping Mon Mar 8 Fuji overnight.',
+        swarm: 'Modify Moxy to checkout Mon Mar 8 morning; forward big suitcases via Yamato Takkyubin (~¥2,500–¥3,200/bag) directly to your Kyoto hotel so you travel to Fuji with an overnight pack.'
+      },
+      {
+        title: '2. Pair teamLab Planets + Marathon Expo on Fri Mar 5 AM',
+        impact: 'Saves ~90 min transit + dodges Sat Expo crowds',
+        orig: 'teamLab Planets (Toyosu) Friday, then back to Tokyo Big Sight (Ariake) Saturday.',
+        swarm: 'Shin-Toyosu and Tokyo Big Sight are 13 min apart on the Yurikamome! Do 8:30 AM teamLab → 11:30 AM Expo Friday; move seated Kintsugi (Tsugu Tsugu Asakusa) to Sat Mar 6 afternoon for an ideal low-step taper.'
+      },
+      {
+        title: '3. Mon Mar 8: Shibuya Mark City Bus (No PM Fuji Train!)',
+        impact: 'Prevents missed transit & missed ryokan dinner',
+        orig: 'Shibuya Saunas morning, then afternoon train to Kawaguchiko.',
+        swarm: 'Last regular JR Fuji Excursion leaves Shinjuku at 10:30 AM! After Shibuya SAUNAS (smart—Kogane-yu is closed 2nd Monday Mar 8!), walk 5 min to Shibuya Mark City 5F for the 1:00 PM or 2:00 PM direct highway bus.'
+      },
+      {
+        title: '4. Tue Mar 9: Direct Fuji → Kyoto via Mishima (Skip Tokyo!)',
+        impact: 'Saves ~2.5 hrs, ¥3–5k/pp & avoids 1-night Tokyo hotel',
+        orig: 'Return to Tokyo Tue evening, then Shinkansen to Kyoto Wed morning.',
+        swarm: 'Take the 90-min Mishima-Kawaguchiko Liner bus to Mishima Sta. North Exit → 1h51m Hikari Shinkansen straight to Kyoto! Arrive Tue evening (5:37 or 7:37 PM) with zero wasted Tokyo hotel switch.'
+      },
+      {
+        title: '5. Sat Mar 13: Uji + Nara + Omizutori + JW Marriott Nara Bridge Night',
+        impact: 'Zero backtracking! Direct 36m train straight to Osaka-Namba for Sumo',
+        orig: 'Thu night Nara (Omizutori), Fri Uji, Sat Nara day — 3 separate trips down the JR Nara Line.',
+        swarm: 'Forward bags Kyoto→Osaka Sat morning, ride south ONCE (Uji AM → Nara PM → 7 PM Omizutori), sleep at JW Marriott Nara (Titanium lounge + breakfast!), then take the 36-min direct Kintetsu train from Shin-Omiya straight to Osaka-Namba Sun AM for Haru Basho Day 1!'
+      },
+      {
+        title: '6. Post-Marathon Quad Protection at Chureito Pagoda',
+        impact: 'Avoids wrecking legs 48h post-marathon',
+        orig: 'Dawn climb at Chureito Pagoda Tue Mar 9.',
+        swarm: 'Chureito has 398 steep steps at peak 48h DOMS. Check isfujivisible.com at 5:45 AM; if clear, use the paved zigzagging slope road alongside the stairs—or enjoy zero-stair Sakasa Fuji reflections from Ubuyagasaki / ryokan / Oishi Park. (Note: Kubota Itchiku Museum is closed Tuesdays!)'
+      },
+      {
+        title: '7. Hedge teamLab Botanical Garden Osaka Monday Closure',
+        impact: 'Prevents showing up to locked gates on Mon Mar 15',
+        orig: 'teamLab Botanical Garden Osaka on Mon Mar 15 night.',
+        swarm: 'teamLab Botanical Garden switched to irregular Monday closures (closing on 3rd Mondays in 2027!). Check immediately when March tickets release late Jan/Feb—backup: shift to Sun Mar 14 @ 8 PM or do Umeda Sky + Kitashinchi bars (Bar, K is closed Sundays!).'
+      }
+    ];
+
+    const STAYS = [
+      {
+        section: 'Tokyo (Mar 4–8 · 4 Nights) — CONFIRMED (Shorten by 1 Night)',
+        subtitle: 'Moxy Tokyo Kinshicho — East Tokyo Marathon Superpower',
+        items: [
+          { name: 'Moxy Tokyo Kinshicho', tier: 'Booked', rate: '4 Nights (Shortened from 5n)', perks: 'Titanium Welcome Gift (500 pts or F&B), 25 min direct Sobu train to Shinjuku start, 8 min direct Sobu Rapid from Tokyo Station finish, 15 min walk to Kameido Tenjin plums!', caveat: 'Modify checkout from Tue Mar 9 → Mon Mar 8 to eliminate overlap with Kawaguchiko.' }
+        ]
+      },
+      {
+        section: 'Mt. Fuji / Kawaguchiko (Mon Mar 8–9 · 1 Night) — BOOK ASAP!',
+        subtitle: 'Always verify room category explicitly states "Mt. Fuji View" (not "Lake Side" or "Garden") & arrive by 6 PM for shuttle / 7 PM for kaiseki.',
+        items: [
+          { name: 'Kozantei Ubuya', tier: 'Bucket-List Splurge', rate: '¥90k–¥130k+ (~$600–$850)', perks: '100% of rooms face Mt. Fuji across the lake; Standard (59m²)+ have private open-air bath; iconic reflection views.', caveat: 'Opens ~3 mos ahead on the 1st of the month (DEC 1, 2026!). Sells out in hours. Public bath restricts large tattoos.' },
+          { name: 'THE KUKUNA', tier: 'Modern Luxury', rate: '¥70k–¥110k+ (~$460–$720)', perks: 'Next to Ubuya; every room has Fuji + lake terrace; rooftop infinity onsen facing Fuji; reservable private bath.', caveat: 'Open now (3–6 mos ahead) — grab Plaza/Tenbo suite if you want in-room private bath.' },
+          { name: 'Fuji Kawaguchiko Onsen Konansou', tier: 'Sweet-Spot Traditional', rate: '¥60k–¥90k (~$400–$600)', perks: 'All 10 "Mt. Fuji Side" rooms have private open-air baths; free rooftop Fuji-view foot bath (heaven for marathon legs!); 4 min to Ropeway.', caveat: 'Avoid "Lake Side" rooms (face away from Fuji). Open now.' },
+          { name: 'La Vista Fujikawaguchiko', tier: 'Best Value / Tattoo-Friendly', rate: '¥45k–¥70k (~$300–$450)', perks: '4 FREE no-reservation private onsen baths (zero tattoo hassle!), quiet north shore near Oishi Park, free late-night ramen.', caveat: 'Book "La Vista Twin/Fourth" or "Rose" rooms (plain Fourth has no Fuji view). Reserve station shuttle in advance.' }
+        ]
+      },
+      {
+        section: 'Kyoto (Tue Mar 9 – Sat Mar 13 · 4 Nights) — Marriott Titanium Elite Picks',
+        subtitle: 'Marriott Bonvoy Titanium Elite picks — lock refundable points/cash rooms early before March pre-sakura inventory vanishes.',
+        items: [
+          { name: 'HOTEL THE MITSUI KYOTO', tier: 'Ultra-Luxury Flagship', rate: '~90k–130k+ pts/nt', perks: 'Free breakfast for 2 at FORNI (¥7.5k value pp!), private natural Thermal Spring SPA (swimwear = tattoo-friendly!), walkable to Kyoto Gyoen.', caveat: '10-min taxi to Pontocho/Gion nightlife.' },
+          { name: 'The Westin Miyako Kyoto', tier: 'Best Titanium Value + Lounge', rate: '~45k–75k pts/nt', perks: 'Free restaurant breakfast for 2 + Westin Club Lounge (cocktails 5–9 PM) + huge SPA KACHO natural onsen + strong suite upgrades.', caveat: 'SPA KACHO has strict no-tattoo policy; Higashiyama/Keage location is 2 subway stops from downtown.' },
+          { name: 'The Chapter Kyoto (Tribute)', tier: 'Best Location / Points Sweet Spot', rate: '~35k–60k pts/nt', perks: 'Steps from Kamo River, Pontocho, Kiyamachi bars & Gion; free daily "Chapter Delight" happy hour (5–6:30 PM for 2); sleek public bath.', caveat: 'Titanium welcome breakfast covers 1 guest only (minor quirk with great Kyoto cafes steps away). Skip reopened Kyoto Marriott (rough early reviews).' }
+        ]
+      },
+      {
+        section: 'Nara (Sat Mar 13 – Sun Mar 14 · 1 Night) — BRIDGE NIGHT DEAL!',
+        subtitle: 'Turns Kyoto → Uji → Nara → Osaka-Namba into a 100% linear route with zero backtracking (ship big bags Kyoto → Osaka via Takkyubin).',
+        items: [
+          { name: 'JW Marriott Hotel Nara', tier: 'Deal + Titanium Sweet Spot', rate: 'Deal / Points', perks: 'Complimentary Executive Lounge for 2 (afternoon tea + evening drinks), full Silk Road Dining breakfast, indoor pool/hot tub, warm luxury service. 10-min walk to Shin-Omiya Sta. → 36-min DIRECT Kintetsu train straight to Osaka-Namba (5 min from Sumo arena!).', caveat: 'Located ~2 km west of Nara Park — use free ~30-min shuttle to Kintetsu-Nara or ¥1,200 taxis to Todai-ji & Omizutori.' }
+        ]
+      },
+      {
+        section: 'Osaka (Sun Mar 14–16 · 2 Nights) — Marriott Titanium Elite Picks',
+        subtitle: 'Stay on the Midosuji Line spine for EDION Arena (Namba), teamLab (Nagai), Osaka Castle & easy Tue morning ITM airport transfers.',
+        items: [
+          { name: 'W Osaka (Shinsaibashi)', tier: 'Top Overall Pick', rate: 'Points / Cash', perks: 'Complimentary full breakfast for 2, strong upgrades, indoor pool/spa. 1 stop / 15-min walk to Namba & Dotonbori, walkable to Bar Nayuta & Bible Club.', caveat: 'No club lounge. Easy 20–25 min taxi to ITM.' },
+          { name: 'Osaka Marriott Miyako (Tennoji)', tier: 'Best Lounge + Value', rate: '~45k–50k pts/nt', perks: 'Floors 38–55 above Tennoji Sta.; guaranteed Executive Lounge + full COOKA breakfast + free Harukas 300 tickets; 3 stops to Namba & 3 stops to Nagai (teamLab)!', caveat: '10-min subway back from Dotonbori nightlife.' },
+          { name: 'The St. Regis Osaka / Osaka Station Hotel', tier: 'Luxury / ITM Convenience', rate: 'Points / Cash', perks: 'St. Regis (Honmachi): Titanium breakfast for 2 + butler. Osaka Station Hotel (Umeda, 2024): standout THE-MOMENT breakfast buffet + fastest ITM access.', caveat: 'Skip Fairfield Namba for Titanium perks (APAC Fairfields exclude free Titanium breakfast!). Osaka Station Specialty Salon is Ambassador/Suite only.' }
+        ]
+      }
+    ];
+
+    const FOOD_SPOTS = [
+      { name: 'Madai Ramen Mengyo', city: 'Tokyo', cat: 'Ramen', tags: ['Tokyo'], bestDay: 'Thu Mar 4', note: '6-min walk from Moxy Kinshicho. Smoked sea bream broth + zosui rice set. Daily 11 AM–9 PM, walk-in.' },
+      { name: 'Godaime Hanayama Udon', city: 'Tokyo', cat: 'Carb-Load', tags: ['Tokyo'], bestDay: 'Sat Mar 6 Lunch', note: 'Nihonbashi (10m from Moxy) — also at Haneda Airport Garden! Ultra-wide silky flat udon. Sat/Sun lunch only (11 AM–4 PM).' },
+      { name: 'TsuruTonTan BIS TOKYO', city: 'Tokyo', cat: 'Carb-Load', tags: ['Tokyo'], bestDay: 'Sat Mar 6 Dinner', note: 'Marunouchi TOKIA B1F (8m from Moxy; Ginza branch closed). Huge runner-friendly udon bowls, open until 10 PM.' },
+      { name: 'USHIGORO / USHIGORO S. Ginza', city: 'Tokyo', cat: 'Celebration Yakiniku', tags: ['Tokyo'], bestDay: 'Sun Mar 7 Dinner', note: 'Verified OPEN Sundays! Elite A5 wagyu (USHIGORO S. has private rooms + grill master). Book early Feb on TableCheck.' },
+      { name: 'Manten Sushi Marunouchi', city: 'Tokyo', cat: 'Sushi Omakase', tags: ['Tokyo'], bestDay: 'Sun Mar 7 Dinner', note: 'Steps from marathon finish! ~20-course Edomae omakase for ¥8,800, verified OPEN Sundays. Book early Jan (2 mos out).' },
+      { name: 'Little Soul Cafe', city: 'Tokyo', cat: 'Vinyl Bar', tags: ['Tokyo', 'Bar'], bestDay: 'Fri Mar 5', note: 'Shimokitazawa iconic vinyl soul/funk/jazz listening bar packed with thousands of records.' },
+      { name: 'Banten 盤天 / Janai Coffee / Bar Trench', city: 'Tokyo', cat: 'Hidden Bars', tags: ['Tokyo', 'Bar'], bestDay: 'Fri Mar 5', note: 'Ebisu cluster: Banten (JBL vinyl bar, TableCheck), Janai Coffee (solve website riddle to book), Bar Trench (walk-in herbal cocktails).' },
+      { name: 'Virtù (Four Seasons Otemachi 39F)', city: 'Tokyo', cat: 'Cocktail Bar', tags: ['Tokyo', 'Bar'], bestDay: 'Sun Mar 7', note: 'World’s 50 Best #48, skyline views over East Tokyo, OPEN Sundays, walk-ins welcome.' },
+      { name: 'Kameido Tenjin Shrine', city: 'Tokyo', cat: 'Plum Blossoms', tags: ['Tokyo', 'Plum'], bestDay: 'Sat Mar 6 AM', note: '15-min walk from Moxy Kinshicho! ~300 plum trees framing vermilion bridges & Tokyo Skytree. Free, open 24h.' },
+      { name: 'Nakamura Tokichi Honten', city: 'Kyoto / Uji', cat: 'Matcha', tags: ['Kyoto / Uji'], bestDay: 'Sat Mar 13 AM', note: '1 min from JR Uji (est. 1854). Pull digital waitlist ticket at 9:45 AM sharp! Bamboo Nama-cha Jelly & matcha soba.' },
+      { name: 'Monk & Badu', city: 'Kyoto / Uji', cat: 'Signature Dining', tags: ['Kyoto / Uji'], bestDay: 'Fri Mar 12 Dinner', note: 'Philosopher’s Path. Monk (Tue–Fri only, 14 seats, wood-fired veg/pizza omakase; book Jan 12 @ 12 PM JST). Sister spot Badu (Tue–Sat) is way easier to book!' },
+      { name: 'Gion Karyo / Kikunoi Roan / Obanzai Menami', city: 'Kyoto / Uji', cat: 'Kaiseki & Obanzai', tags: ['Kyoto / Uji'], bestDay: 'Wed Mar 10', note: 'Classic Kyoto dining across tiers: 2-star Kiyamachi kaiseki (Kikunoi Roan), welcoming Gion kaiseki (Karyo), or lively obanzai (Menami).' },
+      { name: 'Bar K6 / L’Escamoteur / Bee’s Knees / Nokishita711', city: 'Kyoto / Uji', cat: 'Hidden Bars', tags: ['Kyoto / Uji', 'Bar'], bestDay: 'Wed Mar 10 / Thu Mar 11', note: 'Kiyamachi/Pontocho cocktail heaven: whisky library (K6), alchemy bar (L’Escamoteur), "Book Store" speakeasy (Bee’s Knees), liquid cuisine (Nokishita711, TableCheck).' },
+      { name: 'Kitano Tenmangu & Jonangu Shrine', city: 'Kyoto / Uji', cat: 'Plum Blossoms', tags: ['Kyoto / Uji', 'Plum'], bestDay: 'Thu Mar 11 / Fri Mar 12', note: 'Kitano Tenmangu: 1,500 plum trees blooming through mid-March. Jonangu: 150 weeping plums over moss & red camellias.' },
+      { name: 'Hozenji Sanpei / Ajinoya / Fukutaro', city: 'Osaka', cat: 'Okonomiyaki', tags: ['Osaka'], bestDay: 'Sun Mar 14 Dinner', note: 'All verified OPEN Sunday post-sumo! Ajinoya is closed Mon (TableCheck); Hozenji Sanpei sits in atmospheric stone alley.' },
+      { name: 'Chanko Nishinoryu', city: 'Osaka', cat: 'Sumo Hotpot', tags: ['Osaka'], bestDay: 'Sun Mar 14 Dinner', note: '5-min walk from EDION Arena, verified OPEN Sunday (unlike Umeda chanko spots). Authentic former-wrestler chicken-broth chanko.' },
+      { name: 'Yaekatsu (Shinsekai)', city: 'Osaka', cat: 'Kushikatsu', tags: ['Osaka'], bestDay: 'Mon Mar 15 Lunch', note: 'Locals’ #1 kushikatsu + doteyaki in Jan-Jan Yokocho. Open Mon 10:30 AM–8:30 PM (closed Thu).' },
+      { name: 'Bar Nayuta & Bible Club Osaka', city: 'Osaka', cat: 'Hidden Bars', tags: ['Osaka', 'Bar'], bestDay: 'Sun Mar 14 Night', note: 'Minami/Shinsaibashi, BOTH verified OPEN Sundays! Nayuta (no-menu occult-door bespoke cocktails); Bible Club (basement pre-Prohibition).' },
+      { name: 'Bar, K / BAR JUNIPER / CRAFTROOM', city: 'Osaka', cat: 'Hidden & Vinyl Bars', tags: ['Osaka', 'Bar'], bestDay: 'Mon Mar 15 Night', note: 'Kitashinchi/Umeda cluster (Bar, K is CLOSED Sun — reserve 1 wk ahead for Mon!). Vinyl jazz on tube amps, craft gin, 6-seat precision counter.' },
+      { name: 'Osaka Castle Plum Grove', city: 'Osaka', cat: 'Plum Blossoms', tags: ['Osaka', 'Plum'], bestDay: 'Mon Mar 15 AM', note: '1,245 plum trees (105 varieties) hitting peak/late-peak mid-March right under the castle. Free & open Mondays!' }
+    ];
+
+    const BOOKINGS = [
+      { id: 'b1', window: 'NOW (Dec 1, 2026)', urgency: 'urgent', title: 'Shorten Moxy Tokyo Kinshicho (Mar 4–9 → Mar 4–8)', detail: 'Shorten checkout to Mon Mar 8 to eliminate overlap with the Fuji overnight.' },
+      { id: 'b2', window: 'NOW (Dec 1, 2026)', urgency: 'urgent', title: 'Book Kawaguchiko Fuji-View Ryokan (Mon Mar 8–9)', detail: 'Kozantei Ubuya opens March inventory on Dec 1! Konansou, Kukuna & La Vista are open now. Verify room explicitly says "Mt. Fuji view".' },
+      { id: 'b3', window: 'NOW (Dec 1, 2026)', urgency: 'urgent', title: 'Optional: Tokyo Marathon Friendship Run 2027 (Sat Mar 6)', detail: '5K shakeout in Asakusa — overseas registration opened Dec 1, 2026 (first-come, ¥9,900) on marathon.tokyo.' },
+      { id: 'b4', window: 'NOW (Dec 2026)', urgency: 'soon', title: 'Lock Marriott Stays: Kyoto (Mar 9–13), JW Marriott Nara (Sat Mar 13) & Osaka (Mar 14–16)', detail: 'Kyoto (4n): Mitsui / Westin Miyako / Chapter. Nara (1n deal!): JW Marriott Hotel Nara. Osaka (2n): W Osaka / Osaka Marriott Miyako.' },
+      { id: 'b5', window: 'Late Dec 2026', urgency: 'soon', title: 'teamLab Planets Tokyo (Fri Mar 5, 8:30/9:00 AM slot)', detail: 'Official DMM site (~¥3,800+; free date/time changes up to 3x).' },
+      { id: 'b6', window: 'Early Jan 2027', urgency: 'planned', title: 'Manten Sushi Marunouchi (Sun Mar 7) + Kyoto Workshops', detail: 'Manten Sushi opens 2 mos out (TableCheck). Book Tsugu Tsugu Kintsugi (Sat Mar 6 Asakusa), Camellia Tea & Zuiko Kiln Pottery (Fri Mar 12).' },
+      { id: 'b7', window: 'Jan 12, 2027 @ 12 PM JST', urgency: 'planned', title: 'Monk Kyoto (Fri Mar 12 Dinner) or Badu', detail: 'Monk releases 2 mos ahead on TableCheck and sells out in <60 sec. Sister restaurant Badu is the great backup.' },
+      { id: 'b8', window: 'Late Jan / Early Feb 2027', urgency: 'planned', title: 'Verify & Book teamLab Botanical Garden Osaka (Mon Mar 15)', detail: 'Check official site for irregular Monday closure immediately when March tickets drop; pivot to Sun Mar 14 @ 8 PM or Kitashinchi if closed.' },
+      { id: 'b9', window: 'Fri Feb 5, 2027 @ 8:00 PM EST', urgency: 'urgent', title: 'HARU BASHO DAY 1 SUMO TICKETS (Sun Mar 14, EDION Arena)', detail: 'Sat Feb 6 @ 10:00 AM JST on Ticket Oosumo English (sumo.pia.jp/en/sumo03.jsp). Chair S/A/B or 4-person Masu-seki box. Sells out in minutes!' },
+      { id: 'b10', window: 'Early Feb 2027', urgency: 'planned', title: 'Tokyo & Kyoto Dinner/Bar Reservations (1 Mo Out)', detail: 'Sun Mar 7 post-marathon dinner (USHIGORO Ginza / Jumbo Hongo), Sat Mar 6 TsuruTonTan/Italian, Nokishita711, Kyoto Kaiseki, Janai Coffee; The Bellwood (Feb 15); Bar Benfiddich (Feb 20).' },
+      { id: 'b11', window: 'Feb 8–9, 2027 (1 Mo Out)', urgency: 'planned', title: 'Fuji Buses & Mishima→Kyoto Shinkansen', detail: 'Feb 8: Shibuya Mark City → Kawaguchiko bus (1:00 PM, highway-buses.jp). Feb 9: Mishima-Kawaguchiko Liner (1:20 PM, sekitori.jp) + 3:46 PM Hikari Shinkansen (SmartEX @ 10 AM JST).' },
+      { id: 'b12', window: 'Early Mar 2027 (1 Wk Out)', urgency: 'planned', title: 'Bar, K (Mon Mar 15) + Kogane-yu Sauna (Sun Mar 7) + Print Sumo Tix', detail: 'Reserve Bar, K 1 week ahead; book Kogane-yu wristband 1–3 days ahead; print physical Sumo tickets at any 7-Eleven in Tokyo/Kyoto.' }
+    ];
+
+    // State
+    let activeTab = 'itinerary';
+    let activeRegion = 'all';
+    let selectedDayId = 'mar4';
+    let routeMode = 'direct'; // 'direct' | 'tokyo'
+    let foodFilter = 'all';
+    let foodQuery = '';
+
+    const STORAGE_BOOKINGS = 'tokyo2027_bookings_v1';
+    const STORAGE_SPOTS = 'tokyo2027_docspots_v1';
+
+    function safeRead(key, fallback) {
+      try {
+        const raw = window.localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeWrite(key, value) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // Sandboxed iframe: keep state in memory without crashing
+      }
+    }
+
+    let checkedBookings = safeRead(STORAGE_BOOKINGS, {});
+    let customSpots = safeRead(STORAGE_SPOTS, []);
+
+    const toneClasses = {
+      primary: 'bg-[var(--primary)] text-[var(--primary-foreground)]',
+      success: 'border border-[var(--success)] text-[var(--success)]',
+      warning: 'border border-[var(--warning)] text-[var(--warning)]',
+      error: 'border border-[var(--error)] text-[var(--error)]'
+    };
+
+    function getFilteredDays() {
+      return activeRegion === 'all' ? DAYS : DAYS.filter(d => d.region === activeRegion);
+    }
+
+    function getBlocksForDay(day) {
+      if (day.directBlocks) {
+        return routeMode === 'direct' ? day.directBlocks : day.tokyoBlocks;
+      }
+      return day.blocks;
+    }
+
+    function renderDayStripAndList() {
+      const days = getFilteredDays();
+      if (!days.some(d => d.id === selectedDayId)) {
+        selectedDayId = days[0].id;
+      }
+
+      // Horizontal compact strip (great on mobile + desktop quick jump)
+      const strip = document.getElementById('day-strip');
+      strip.innerHTML = days.map(d => {
+        const active = d.id === selectedDayId;
+        const spotCount = customSpots.filter(s => s.dayId === d.id).length;
+        return `
+          <button type="button" data-select-day="${d.id}" class="shrink-0 px-3 py-2 rounded-lg text-left transition cursor-pointer border ${
+            active
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+              : 'bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:border-[var(--primary)]'
+          }">
+            <div class="text-xs font-bold leading-tight">${d.shortDate} <span class="font-normal opacity-80">${d.dow}</span></div>
+            <div class="text-xs opacity-80 truncate max-w-[110px]">${d.city.split(' ')[0]}${spotCount ? ' · +' + spotCount : ''}</div>
+          </button>
+        `;
+      }).join('');
+
+      // Desktop sidebar list
+      const list = document.getElementById('day-list');
+      list.innerHTML = days.map(d => {
+        const active = d.id === selectedDayId;
+        const spotCount = customSpots.filter(s => s.dayId === d.id).length;
+        return `
+          <button type="button" data-select-day="${d.id}" class="w-full text-left p-3 rounded-xl border transition cursor-pointer space-y-1 ${
+            active
+              ? 'bg-[var(--content)] border-[var(--primary)] ring-1 ring-[var(--primary)]'
+              : 'bg-[var(--card)] border-[var(--border)] hover:border-[var(--primary)]'
+          }">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-[var(--foreground)]">${d.date}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full font-medium ${toneClasses[d.badgeTone] || ''}">${d.badge}</span>
+            </div>
+            <div class="text-xs font-medium text-[var(--foreground)] leading-snug">${d.title}</div>
+            <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+              <span>${d.city}</span>
+              ${spotCount ? `<span class="text-[var(--primary)] font-semibold">+${spotCount} custom spot${spotCount > 1 ? 's' : ''}</span>` : ''}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      renderDayDetail();
+    }
+
+    function renderDayDetail() {
+      const day = DAYS.find(d => d.id === selectedDayId) || DAYS[0];
+      const blocks = getBlocksForDay(day);
+      const dayCustomSpots = customSpots.filter(s => s.dayId === day.id);
+      const dayIdx = DAYS.findIndex(d => d.id === day.id);
+      const prevDay = DAYS[dayIdx - 1];
+      const nextDay = DAYS[dayIdx + 1];
+
+      const detail = document.getElementById('day-detail');
+      detail.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 pb-3 border-b border-[var(--border)]">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-mono font-semibold text-[var(--primary)]">${day.date}</span>
+              <span class="text-xs text-[var(--muted-foreground)]">· ${day.city}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full font-medium ${toneClasses[day.badgeTone] || ''}">${day.badge}</span>
+            </div>
+            <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">${day.title}</h2>
+            <div class="text-xs text-[var(--muted-foreground)]">Stay: <strong class="text-[var(--foreground)]">${day.hotel}</strong></div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" ${prevDay ? `data-select-day="${prevDay.id}"` : 'disabled'} class="px-2.5 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] ${prevDay ? 'cursor-pointer hover:opacity-80' : 'opacity-40 cursor-not-allowed'}">← Prev</button>
+            <button type="button" ${nextDay ? `data-select-day="${nextDay.id}"` : 'disabled'} class="px-2.5 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] ${nextDay ? 'cursor-pointer hover:opacity-80' : 'opacity-40 cursor-not-allowed'}">Next →</button>
+          </div>
+        </div>
+
+        <!-- Original vs Optimized Callout -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div class="rounded-lg bg-[var(--content)] border border-[var(--card-border)] p-3 space-y-1">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wide">Original Email Draft</div>
+            <p class="text-xs text-[var(--foreground)] leading-relaxed">${day.origDraft}</p>
+          </div>
+          <div class="rounded-lg bg-[var(--content)] border border-[var(--primary)] p-3 space-y-1">
+            <div class="text-xs font-semibold text-[var(--primary)] uppercase tracking-wide">Optimized Strategy &amp; Catches</div>
+            <p class="text-xs text-[var(--foreground)] leading-relaxed">${day.swarmNote}</p>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="space-y-2.5">
+          ${blocks.map(b => `
+            <div class="flex gap-3 p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="w-16 sm:w-20 shrink-0 pt-0.5">
+                <div class="text-xs font-mono font-bold text-[var(--primary)]">${b.time}</div>
+                <span class="inline-block mt-1 px-1.5 py-0.5 rounded text-xs bg-[var(--secondary)] text-[var(--secondary-foreground)]">${b.tag}</span>
+              </div>
+              <div class="space-y-1 min-w-0">
+                <div class="text-xs sm:text-sm font-semibold text-[var(--foreground)]">${b.title}</div>
+                <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${b.detail}</p>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+
+        ${dayCustomSpots.length ? `
+          <div class="pt-2 border-t border-[var(--border)] space-y-2">
+            <div class="text-xs font-semibold text-[var(--primary)] uppercase tracking-wide">Custom Added Spots</div>
+            ${dayCustomSpots.map(s => `
+              <div class="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[var(--content)] border border-[var(--primary)]">
+                <div class="text-xs"><strong>${escapeHtml(s.name)}</strong> ${s.note ? `<span class="text-[var(--muted-foreground)]">— ${escapeHtml(s.note)}</span>` : ''}</div>
+                <button type="button" data-remove-spot="${s.id}" class="text-xs text-[var(--error)] cursor-pointer hover:underline">Remove</button>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function renderSwaps() {
+      document.getElementById('swaps-grid').innerHTML = SWAPS.map(s => `
+        <div class="rounded-xl bg-[var(--content)] border border-[var(--card-border)] p-3.5 space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${s.title}</h3>
+          </div>
+          <span class="inline-block px-2 py-0.5 rounded-full text-xs font-medium border border-[var(--success)] text-[var(--success)]">${s.impact}</span>
+          <div class="text-xs space-y-1.5 pt-1">
+            <p class="text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">Original plan:</strong> ${s.orig}</p>
+            <p class="text-[var(--foreground)]"><strong class="text-[var(--primary)]">Optimized fix:</strong> ${s.swarm}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderStays() {
+      document.getElementById('stays-content').innerHTML = STAYS.map(group => `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold text-[var(--foreground)]">${group.section}</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">${group.subtitle}</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${group.items.map(item => `
+              <div class="rounded-xl bg-[var(--content)] border border-[var(--card-border)] p-3.5 space-y-2">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${item.name}</div>
+                    <div class="text-xs font-mono text-[var(--muted-foreground)]">${item.rate}</div>
+                  </div>
+                  <span class="shrink-0 px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">${item.tier}</span>
+                </div>
+                <p class="text-xs text-[var(--foreground)] leading-relaxed">${item.perks}</p>
+                <p class="text-xs text-[var(--warning)] leading-relaxed"><strong>Watch-out:</strong> ${item.caveat}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderFood() {
+      const q = foodQuery.trim().toLowerCase();
+      const list = FOOD_SPOTS.filter(f => {
+        const matchFilter = foodFilter === 'all' || f.tags.includes(foodFilter);
+        const matchQuery = !q || (f.name + ' ' + f.cat + ' ' + f.city + ' ' + f.note).toLowerCase().includes(q);
+        return matchFilter && matchQuery;
+      });
+      document.getElementById('food-grid').innerHTML = list.length
+        ? list.map(f => `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="flex items-start justify-between gap-2">
+                <div class="text-xs sm:text-sm font-bold text-[var(--foreground)]">${f.name}</div>
+                <span class="shrink-0 px-2 py-0.5 rounded-full text-xs bg-[var(--secondary)] text-[var(--secondary-foreground)]">${f.cat}</span>
+              </div>
+              <div class="text-xs text-[var(--primary)] font-medium">${f.city} · Best: ${f.bestDay}</div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${f.note}</p>
+            </div>
+          </div>
+        `).join('')
+        : `<div class="col-span-full text-center py-8 text-xs text-[var(--muted-foreground)]">No matching spots found.</div>`;
+    }
+
+    function renderBookings() {
+      const done = BOOKINGS.filter(b => checkedBookings[b.id]).length;
+      const pct = Math.round((done / BOOKINGS.length) * 100);
+      document.getElementById('booking-progress').textContent = `${done} / ${BOOKINGS.length} done (${pct}%)`;
+      document.getElementById('booking-bar').style.width = `${pct}%`;
+
+      const urgencyBadge = {
+        urgent: 'border border-[var(--error)] text-[var(--error)]',
+        soon: 'border border-[var(--warning)] text-[var(--warning)]',
+        planned: 'border border-[var(--border)] text-[var(--muted-foreground)]'
+      };
+
+      document.getElementById('bookings-list').innerHTML = BOOKINGS.map(b => {
+        const isDone = !!checkedBookings[b.id];
+        return `
+          <label class="flex items-start gap-3 p-3 rounded-xl border transition cursor-pointer ${
+            isDone ? 'bg-[var(--content)] border-[var(--card-border)] opacity-65' : 'bg-[var(--content)] border-[var(--border)] hover:border-[var(--primary)]'
+          }">
+            <input type="checkbox" ${isDone ? 'checked' : ''} data-toggle-booking="${b.id}" class="mt-0.5 accent-[var(--primary)] cursor-pointer" />
+            <div class="space-y-1 flex-1 min-w-0">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs sm:text-sm font-semibold ${isDone ? 'line-through text-[var(--muted-foreground)]' : 'text-[var(--foreground)]'}">${b.title}</span>
+                <span class="px-2 py-0.5 rounded-full text-xs font-mono ${urgencyBadge[b.urgency]}">${b.window}</span>
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${b.detail}</p>
+            </div>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function renderCustomSpots() {
+      const select = document.getElementById('spot-day');
+      if (!select.options.length) {
+        select.innerHTML = DAYS.map(d => `<option value="${d.id}">${d.date} — ${d.city}</option>`).join('');
+      }
+      const container = document.getElementById('custom-spots-list');
+      if (!customSpots.length) {
+        container.innerHTML = `<div class="rounded-lg bg-[var(--content)] border border-[var(--card-border)] p-4 text-xs text-[var(--muted-foreground)]">No custom spots added yet. Add spots above and they'll appear inside that day's timeline!</div>`;
+        return;
+      }
+      container.innerHTML = customSpots.map(s => {
+        const d = DAYS.find(x => x.id === s.dayId);
+        return `
+          <div class="flex items-center justify-between gap-2 p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="text-xs space-y-0.5">
+              <div><strong class="text-[var(--foreground)]">${escapeHtml(s.name)}</strong> <span class="text-[var(--primary)] font-mono">(${d ? d.shortDate : s.dayId})</span></div>
+              ${s.note ? `<div class="text-[var(--muted-foreground)]">${escapeHtml(s.note)}</div>` : ''}
+            </div>
+            <button type="button" data-remove-spot="${s.id}" class="text-xs text-[var(--error)] cursor-pointer hover:underline shrink-0">Remove</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function selectDay(id) {
+      selectedDayId = id;
+      renderDayStripAndList();
+    }
+
+    function toggleBooking(id) {
+      checkedBookings[id] = !checkedBookings[id];
+      safeWrite(STORAGE_BOOKINGS, checkedBookings);
+      renderBookings();
+    }
+
+    function removeSpot(id) {
+      customSpots = customSpots.filter(s => s.id !== id);
+      safeWrite(STORAGE_SPOTS, customSpots);
+      renderCustomSpots();
+      renderDayStripAndList();
+    }
+
+    // Delegated click & change handlers (works cleanly under strict CSP)
+    document.addEventListener('click', e => {
+      const dayBtn = e.target.closest('[data-select-day]');
+      if (dayBtn && !dayBtn.disabled) {
+        selectDay(dayBtn.getAttribute('data-select-day'));
+        return;
+      }
+      const removeBtn = e.target.closest('[data-remove-spot]');
+      if (removeBtn) {
+        removeSpot(removeBtn.getAttribute('data-remove-spot'));
+        return;
+      }
+    });
+
+    document.addEventListener('change', e => {
+      const cb = e.target.closest('[data-toggle-booking]');
+      if (cb) {
+        toggleBooking(cb.getAttribute('data-toggle-booking'));
+      }
+    });
+
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          const isAct = b.dataset.tab === activeTab;
+          b.className = `tab-btn whitespace-nowrap px-3.5 py-2 rounded-lg text-xs font-semibold transition cursor-pointer ${
+            isAct
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+              : 'bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]'
+          }`;
+        });
+        document.querySelectorAll('.tab-panel').forEach(p => {
+          p.classList.toggle('hidden', p.id !== `tab-${activeTab}`);
+        });
+      });
+    });
+
+    // Region filter
+    document.querySelectorAll('.region-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeRegion = btn.dataset.region;
+        document.querySelectorAll('.region-btn').forEach(b => {
+          const isAct = b.dataset.region === activeRegion;
+          b.className = `region-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer ${
+            isAct
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+              : 'bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]'
+          }`;
+        });
+        renderDayStripAndList();
+      });
+    });
+
+    // Route toggle
+    function updateRouteButtons() {
+      const dBtn = document.getElementById('route-direct');
+      const tBtn = document.getElementById('route-tokyo');
+      dBtn.className = `px-2.5 py-1 text-xs font-medium cursor-pointer ${routeMode === 'direct' ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--card)] text-[var(--muted-foreground)]'}`;
+      tBtn.className = `px-2.5 py-1 text-xs font-medium cursor-pointer ${routeMode === 'tokyo' ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--card)] text-[var(--muted-foreground)]'}`;
+      renderDayDetail();
+    }
+    document.getElementById('route-direct').addEventListener('click', () => { routeMode = 'direct'; updateRouteButtons(); });
+    document.getElementById('route-tokyo').addEventListener('click', () => { routeMode = 'tokyo'; updateRouteButtons(); });
+
+    // Food filter & search
+    document.querySelectorAll('.food-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        foodFilter = btn.dataset.foodFilter;
+        document.querySelectorAll('.food-filter-btn').forEach(b => {
+          const isAct = b.dataset.foodFilter === foodFilter;
+          b.className = `food-filter-btn whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer ${
+            isAct
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+              : 'bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]'
+          }`;
+        });
+        renderFood();
+      });
+    });
+    document.getElementById('food-search').addEventListener('input', e => {
+      foodQuery = e.target.value;
+      renderFood();
+    });
+
+    // Urgent drawer toggle
+    document.getElementById('toggle-alerts-banner').addEventListener('click', () => {
+      document.getElementById('urgent-drawer').classList.toggle('hidden');
+    });
+    document.getElementById('close-drawer').addEventListener('click', () => {
+      document.getElementById('urgent-drawer').classList.add('hidden');
+    });
+
+    // Add custom spot form
+    document.getElementById('add-spot-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('spot-name').value.trim();
+      const dayId = document.getElementById('spot-day').value;
+      const note = document.getElementById('spot-note').value.trim();
+      if (!name) return;
+      customSpots.push({ id: String(Date.now()), name, dayId, note });
+      safeWrite(STORAGE_SPOTS, customSpots);
+      document.getElementById('spot-name').value = '';
+      document.getElementById('spot-note').value = '';
+      renderCustomSpots();
+      renderDayStripAndList();
+    });
+
+    // Theme toggle (follows system preference initially)
+    const themeBtn = document.getElementById('theme-toggle');
+    function applyTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      themeBtn.textContent = dark ? 'Light Mode' : 'Dark Mode';
+      safeWrite('japan2027_theme', dark ? 'dark' : 'light');
+    }
+    const savedTheme = safeRead('japan2027_theme', null);
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+    themeBtn.addEventListener('click', () => {
+      applyTheme(!document.documentElement.classList.contains('dark'));
+    });
+
+    // Initial render
+    renderDayStripAndList();
+    renderSwaps();
+    renderStays();
+    renderFood();
+    renderBookings();
+    renderCustomSpots();
+  </script>
+</body>
+</html>
